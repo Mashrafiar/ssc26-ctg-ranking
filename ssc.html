@@ -39,14 +39,73 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;background:rad
 .group.soon{opacity:.5;cursor:not-allowed}.group.soon:hover{transform:none;border-color:#ffffff10}
 .group.soon .arrow{font-size:11px;font-weight:900;letter-spacing:.1em;color:#8090aa}
 </style>
+<style id="rescrutiny-notice">
+.rs-notice{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:28px;align-items:center;margin:26px 0 0;padding:26px 28px 26px 30px;border:1px solid #f5b83d3a;border-left:5px solid #f5b83d;border-radius:22px;background:linear-gradient(120deg,#1a2240,#101a33 62%);box-shadow:0 28px 80px #0007;scroll-margin-top:16px}
+.rs-notice+.hero{padding-top:46px}
+.rs-tag{display:inline-flex;align-items:center;gap:7px;padding:5px 11px 5px 9px;border-radius:999px;background:#f5b83d;color:#1a1200;font-size:12px;font-weight:800}
+.rs-tag:before{content:"";width:7px;height:7px;border-radius:50%;background:#1a1200}
+.rs-notice h2{margin:12px 0 10px;font-size:clamp(21px,3.3vw,31px);line-height:1.3;font-weight:800;letter-spacing:-.01em;color:#fff}
+.rs-notice p{margin:0;max-width:64ch;color:#b6c2d8;font-size:14.5px;line-height:1.85}
+.rs-facts{display:flex;flex-wrap:wrap;gap:8px 26px;margin:16px 0 0;padding:0;list-style:none}
+.rs-facts li{display:flex;flex-direction:column;gap:2px}
+.rs-facts b{font-size:19px;font-weight:800;color:#f5b83d}
+.rs-facts span{font-size:12px;color:#8e9bb3}
+.rs-note{margin:14px 0 0;font-size:12.5px;line-height:1.7;color:#8e9bb3}
+.rs-cta{display:inline-flex;align-items:center;margin-top:18px;padding:11px 19px;border-radius:12px;background:#f5b83d;color:#1a1200;font-size:14px;font-weight:800;text-decoration:none;transition:filter .15s ease}
+.rs-cta:hover{filter:brightness(1.08)}
+.rs-cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.rs-art{width:100%;max-width:250px;justify-self:end}
+.rs-art svg{display:block;width:100%;height:auto;overflow:visible}
+.rs-row{fill:#ffffff0c;stroke:#ffffff1c}
+.rs-bar{fill:#ffffff24}
+.rs-pos{fill:#7f8ca6;font:700 12px Inter,sans-serif}
+.rs-hit{fill:#f5b83d;stroke:#ffd27a}
+.rs-hit-ink{fill:#1a1200}
+.rs-hit-bar{fill:#1a120040}
+.rs-up{animation:rs-up 1.15s cubic-bezier(.22,.8,.22,1) .8s both}
+.rs-d1{animation:rs-down 1.15s cubic-bezier(.22,.8,.22,1) .8s both}
+.rs-pop{animation:rs-pop .5s ease 1.7s both}
+@keyframes rs-up{from{transform:translateY(72px)}to{transform:translateY(0)}}
+@keyframes rs-down{from{transform:translateY(-36px)}to{transform:translateY(0)}}
+@keyframes rs-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+.rs-pop{transform-box:fill-box;transform-origin:center}
+@media(max-width:760px){.rs-notice{grid-template-columns:1fr;gap:18px;padding:20px 18px 22px 20px;border-radius:18px}.rs-art{order:-1;max-width:210px;justify-self:center}.rs-notice+.hero{padding-top:30px}}
+@media(prefers-reduced-motion:reduce){.rs-up,.rs-d1,.rs-pop{animation:none!important}.rs-cta{transition:none}}
+html[data-theme="light"] .rs-notice{background:linear-gradient(120deg,#fff7e2,#ffffff 70%);border-color:#efce85;border-left-color:#f5a623;box-shadow:0 18px 50px #b4530916}
+html[data-theme="light"] .rs-notice h2{color:#0b1a33}
+html[data-theme="light"] .rs-notice p{color:#475569}
+html[data-theme="light"] .rs-facts b{color:#b45309}
+html[data-theme="light"] .rs-facts span,html[data-theme="light"] .rs-note{color:#64748b}
+html[data-theme="light"] .rs-row{fill:#0b1a3308;stroke:#dbe4f0}
+html[data-theme="light"] .rs-bar{fill:#0b1a3322}
+html[data-theme="light"] .rs-pos{fill:#64748b}
+html[data-theme="light"] .rs-hit{stroke:#e29a14}
+</style>
 <link rel="stylesheet" href="site-ui.css">
 <script src="site-ui.js" data-features="theme,lookup" data-exam="ssc"></script>
 </head>
 <body><div class="wrap">
 <header class="nav"><div class="brand"><img src="brand-logo.svg" alt="SSC26 CTG"><div><b>SSC26 CTG Board Ranking</b><span>Chattogram Board • SSC 2026</span></div></div><div class="nav-right"><nav class="exam-switch" aria-label="Switch exam"><a href="ssc.html" class="on" aria-current="page">SSC 26</a><a href="hsc.html">HSC 26</a></nav><div class="status">LIVE • SSC 2026</div></div></header>
 <main>
+<section class="rs-notice" id="rescrutiny" aria-labelledby="rs-title">
+<div class="rs-text"><span class="rs-tag">নতুন আপডেট</span>
+<h2 id="rs-title">Rescrutiny-র পর আপডেট হওয়া ফলাফল যুক্ত হয়েছে</h2>
+<p>SSC 2026-এর Rescrutiny-র পর যাদের ফলাফল পরিবর্তন হয়েছে, তাদের আপডেটেড GPA, বিষয়ভিত্তিক নম্বর ও গ্রেড এবং র‍্যাঙ্কিং এই সাইটে যুক্ত করা হয়েছে।</p>
+
+<p class="rs-note">অন্যদের ফলাফল বদলানোয় আপনার র‍্যাঙ্কও পরিবর্তিত হতে পারে।</p>
+<a class="rs-cta" href="#groups">গ্রুপ বেছে র‍্যাঙ্কিং দেখুন</a></div>
+<div class="rs-art"><svg viewBox="0 0 240 150" role="img" aria-label="র‍্যাঙ্কিং তালিকায় একটি সারি দুই ধাপ ওপরে উঠছে">
+<text class="rs-pos" x="14" y="26">1</text><text class="rs-pos" x="14" y="62">2</text><text class="rs-pos" x="14" y="98">3</text><text class="rs-pos" x="14" y="134">4</text>
+<g><rect class="rs-row" x="34" y="6" width="204" height="30" rx="9"/><rect class="rs-bar" x="48" y="15" width="104" height="5" rx="2.5"/><rect class="rs-bar" x="48" y="24" width="64" height="4" rx="2"/><rect class="rs-bar" x="200" y="17" width="26" height="8" rx="4"/></g>
+<g class="rs-d1"><rect class="rs-row" x="34" y="78" width="204" height="30" rx="9"/><rect class="rs-bar" x="48" y="87" width="86" height="5" rx="2.5"/><rect class="rs-bar" x="48" y="96" width="58" height="4" rx="2"/><rect class="rs-bar" x="200" y="89" width="26" height="8" rx="4"/></g>
+<g class="rs-d1"><rect class="rs-row" x="34" y="114" width="204" height="30" rx="9"/><rect class="rs-bar" x="48" y="123" width="96" height="5" rx="2.5"/><rect class="rs-bar" x="48" y="132" width="50" height="4" rx="2"/><rect class="rs-bar" x="200" y="125" width="26" height="8" rx="4"/></g>
+<g class="rs-up"><rect class="rs-hit" x="34" y="42" width="204" height="30" rx="9"/><rect class="rs-hit-bar" x="48" y="51" width="92" height="5" rx="2.5"/><rect class="rs-hit-bar" x="48" y="60" width="60" height="4" rx="2"/><rect class="rs-hit-bar" x="200" y="53" width="26" height="8" rx="4"/></g>
+<g class="rs-pop"><circle cx="232" cy="42" r="13" fill="#1a1200" stroke="#f5b83d" stroke-width="2"/><path d="M226 45 l6 -7 l6 7" fill="none" stroke="#f5b83d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg></div>
+</section>
+
 <section class="hero"><div class="eyebrow">CHATTOGRAM BOARD • SSC 2026</div><div class="home-status">✓ Recheck / Re-scrutiny Updated Result</div><h1>Results,<br><span>ranked better.</span></h1><p>চট্টগ্রাম বোর্ডের SSC 2026 ফলাফলকে আরও সহজভাবে explore করুন—group ranking, student details এবং school-wise performance এক জায়গায়।</p><div class="home-guide"><span><b>Student name</b> → Individual Result</span><span><b>Institute</b> → School Ranking</span><span><b>Search / Filter</b> → Find students</span></div></section>
-<section class="panel"><div class="panel-head"><div><small>EXPLORE RANKINGS</small><h2>Choose your group</h2></div><p>Updated result & ranking</p></div>
+<section class="panel" id="groups" style="scroll-margin-top:16px"><div class="panel-head"><div><small>EXPLORE RANKINGS</small><h2>Choose your group</h2></div><p>Updated result & ranking</p></div>
 <div class="groups">
 <a class="group" href="science.html"><div class="tag">01 • SCIENCE</div><div><b>Science</b><small>Board ranking • GPA • Total Marks • Student details</small></div><div class="arrow">↗</div></a>
 <a class="group" href="business.html"><div class="tag">02 • BUSINESS</div><div><b>Business Studies</b><small>Ranking • advanced search • school performance</small></div><div class="arrow">↗</div></a>
